@@ -428,7 +428,7 @@ a {
     display: none;
   }
 
-  .navbar .show {
+  .navbar.show {
     display: block;
   }
 
@@ -540,7 +540,7 @@ a {
 }
 .home {
   min-height: 100vh;
-  background-image: url("../img/hero.png");
+  background-image: url("./hero.png");
   background-size: cover;
   background-position: center;
   padding: 15px;
@@ -746,6 +746,34 @@ footer {
 
 .social-link a:hover {
     color: rgb(236, 241, 250)
+}
+
+.photo-gallery {
+    background-color: rgb(236, 241, 250);
+    padding: 100px 15px;
+}
+
+.picture-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    width: 100%;
+}
+
+.picture-box {
+    flex: 0 0 calc(50% - 12px);
+    max-width: calc(50% - 12px);
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(1, 20, 62, 0.08);
+}
+
+.picture-img img {
+    width: 100%;
+    display: block;
 }
 
 .copyright {
@@ -1005,6 +1033,10 @@ footer {
 @media (max-width: 768px) {
     .c-grid { grid-template-columns: 1fr; }
     .form-row { grid-template-columns: 1fr; }
+    .picture-box {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
 }
 .about {
   padding: 100px 15px;
